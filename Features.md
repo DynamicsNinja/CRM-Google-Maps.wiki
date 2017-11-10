@@ -12,7 +12,7 @@ There are 3 types of address parameters that can be passed to the Google Maps we
 2. All in one address field
 3. Multiple fields address
 ## Composite address field
-You can use OOB composite address field (eg. address1_conposite,address2_conposite,address2_conposite) by typing `address=address1_composite` in the custom parameters text area.
+You can use OOB composite address field (eg. address1_composite,address2_composite,address2_composite) by typing `address=address1_composite` in the custom parameters text area.
  ![google_addresses_image](https://raw.githubusercontent.com/DynamicsNinja/CRM-Google-Maps/master/docs/address_composite.png)
 ## All in one address field
  ![google_addresses_image](https://raw.githubusercontent.com/DynamicsNinja/CRM-Google-Maps/master/docs/address_one_field.png)
