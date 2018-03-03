@@ -23,3 +23,5 @@ You can use multiple fields for the same address separated by parts (eg. street 
 # Multiple addresses on the same map
  ![google_addresses_image](https://raw.githubusercontent.com/DynamicsNinja/CRM-Google-Maps/master/docs/multiple_addresses.png)
 You can use methods shown above to add multiple addresses on a map by passing addresses joined by colon (,) sign like `address=address1_composite,new_street+new_country+new_zip,new_full_address_field_name`
+# Zoom parameter
+You can define zoom level for each map by passing the zoom parameter `zoom=5` in the web resource parameters. Zoom level will be relevant only if you have only 1 marker on the map. Otherwise, for multiple markers, optimal zoom level will be calculated based on marker positions. Zoom values must be in range 1-20.
